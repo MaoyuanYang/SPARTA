@@ -1,0 +1,14 @@
+{
+  "seed": 3407,
+  "held_out_chromosome": "chr16",
+  "selected_genes": [
+    "ENSG00000185338",
+    "ENSG00000197006"
+  ],
+  "coverage": {
+    "true": 2,
+    "false": 1
+  },
+  "source": "Subset of the published training_K562 benchmark and archived K562 SPARTA inputs and held-out predictions.",
+  "expected_sha256": "b7629a96280b61ea25d4ba92d187fba0937b2fd19485e73736654406877e12c4"
+}

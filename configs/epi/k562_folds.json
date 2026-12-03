@@ -1,0 +1,3186 @@
+{
+  "splits": {
+    "chr1": {
+      "held_out_chromosome": "chr1",
+      "training_chromosomes": [
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 826,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr20",
+            "chr4",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr2",
+            "chr21",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr22",
+            "chr6",
+            "chr8"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr12",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr7",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr12",
+            "chr2",
+            "chr21",
+            "chr3",
+            "chr5",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr11",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr20",
+            "chr22",
+            "chr4",
+            "chr6",
+            "chr7",
+            "chr8"
+          ]
+        }
+      ]
+    },
+    "chr2": {
+      "held_out_chromosome": "chr2",
+      "training_chromosomes": [
+        "chr1",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 307,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr13",
+            "chr19",
+            "chr20",
+            "chr21",
+            "chr4",
+            "chr6",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr18",
+            "chr3",
+            "chr5",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr19",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr4",
+            "chr6",
+            "chr7",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr22",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr18",
+            "chr19",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr7",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr3": {
+      "held_out_chromosome": "chr3",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 802,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr20",
+            "chr4",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr2",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr22",
+            "chr6",
+            "chr8"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr12",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr4",
+            "chr5",
+            "chr7",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr12",
+            "chr2",
+            "chr21",
+            "chr5",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr11",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr20",
+            "chr22",
+            "chr4",
+            "chr6",
+            "chr7",
+            "chr8"
+          ]
+        }
+      ]
+    },
+    "chr4": {
+      "held_out_chromosome": "chr4",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 109,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr22",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr3",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr5",
+            "chr8",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr22",
+            "chr3",
+            "chr6",
+            "chr7"
+          ]
+        }
+      ]
+    },
+    "chr5": {
+      "held_out_chromosome": "chr5",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 254,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr13",
+            "chr14",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr6",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr7",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr15",
+            "chr22",
+            "chr3",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr13",
+            "chr14",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr4",
+            "chr6",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr20",
+            "chr4",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr22",
+            "chr3",
+            "chr6",
+            "chr7",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr6": {
+      "held_out_chromosome": "chr6",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 508,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr14",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr3",
+            "chr5",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr4",
+            "chr7",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr4",
+            "chr7",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr7": {
+      "held_out_chromosome": "chr7",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 299,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr13",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr4",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr18",
+            "chr3",
+            "chr5",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr4",
+            "chr6",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr22",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr8": {
+      "held_out_chromosome": "chr8",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 793,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr19",
+            "chr22",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr16",
+            "chr18",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr13",
+            "chr16",
+            "chr18",
+            "chr20",
+            "chr3",
+            "chr4",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr12",
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr7",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr12",
+            "chr2",
+            "chr21",
+            "chr5",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr11",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7"
+          ]
+        }
+      ]
+    },
+    "chr9": {
+      "held_out_chromosome": "chr9",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 96,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr15",
+            "chr16",
+            "chr19",
+            "chr2",
+            "chr4",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr17",
+            "chr18",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr18",
+            "chr3",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7"
+          ]
+        }
+      ]
+    },
+    "chr10": {
+      "held_out_chromosome": "chr10",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 110,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr19",
+            "chr2",
+            "chr22",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr17",
+            "chr18",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr18",
+            "chr3",
+            "chr4",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr5",
+            "chr8",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7"
+          ]
+        }
+      ]
+    },
+    "chr11": {
+      "held_out_chromosome": "chr11",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 1401,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr22"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr12",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr16",
+            "chr21",
+            "chr6",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr5"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr12",
+            "chr17",
+            "chr18",
+            "chr3",
+            "chr4",
+            "chr5"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr6",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        }
+      ]
+    },
+    "chr12": {
+      "held_out_chromosome": "chr12",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 595,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr13",
+            "chr14",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr11",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr7",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr15",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr13",
+            "chr14",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr4",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr16",
+            "chr18",
+            "chr21",
+            "chr4",
+            "chr7",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr6",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr13": {
+      "held_out_chromosome": "chr13",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 11,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr4",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr3",
+            "chr7",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr15",
+            "chr17",
+            "chr20",
+            "chr22",
+            "chr5",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr14": {
+      "held_out_chromosome": "chr14",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 139,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr15",
+            "chr16",
+            "chr19",
+            "chr2",
+            "chr22",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr17",
+            "chr18",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr18",
+            "chr20",
+            "chr3",
+            "chr4",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr17",
+            "chr21",
+            "chr5",
+            "chr8",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7"
+          ]
+        }
+      ]
+    },
+    "chr15": {
+      "held_out_chromosome": "chr15",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 60,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr4",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr3",
+            "chr7",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr13",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr13",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr16": {
+      "held_out_chromosome": "chr16",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 172,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr14",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr22",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr15",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr15",
+            "chr20",
+            "chr3",
+            "chr4",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr14",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr17",
+            "chr21",
+            "chr5",
+            "chr8",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7"
+          ]
+        }
+      ]
+    },
+    "chr17": {
+      "held_out_chromosome": "chr17",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 323,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr18",
+            "chr19",
+            "chr22",
+            "chr6",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr21",
+            "chr3",
+            "chr5",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr22",
+            "chr4",
+            "chr6",
+            "chr7",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr15",
+            "chr16",
+            "chr2",
+            "chr20",
+            "chr4",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr18",
+            "chr19",
+            "chr21",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr6",
+            "chr7",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr18": {
+      "held_out_chromosome": "chr18",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 69,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr19",
+            "chr2",
+            "chr4",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr3",
+            "chr7",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr19",
+            "chr2",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr19": {
+      "held_out_chromosome": "chr19",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr20",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 2260,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr16",
+            "chr2",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr18",
+            "chr20",
+            "chr21",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr7",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr21",
+            "chr22",
+            "chr7",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr16",
+            "chr18",
+            "chr2",
+            "chr20",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr9"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr18",
+            "chr20",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr2",
+            "chr21",
+            "chr22",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        }
+      ]
+    },
+    "chr20": {
+      "held_out_chromosome": "chr20",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr21",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 113,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr19",
+            "chr2",
+            "chr22",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr17",
+            "chr18",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr18",
+            "chr3",
+            "chr4",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr17",
+            "chr21",
+            "chr5",
+            "chr8",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7"
+          ]
+        }
+      ]
+    },
+    "chr21": {
+      "held_out_chromosome": "chr21",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr22",
+        "chrX"
+      ],
+      "n_test": 45,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr13",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr4",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr14",
+            "chr3",
+            "chr7",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr22",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr15",
+            "chr17",
+            "chr20",
+            "chr22",
+            "chr5",
+            "chr8",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7",
+            "chr9"
+          ]
+        }
+      ]
+    },
+    "chr22": {
+      "held_out_chromosome": "chr22",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chrX"
+      ],
+      "n_test": 99,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr15",
+            "chr16",
+            "chr19",
+            "chr2",
+            "chr4",
+            "chr6"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr17",
+            "chr18",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr5",
+            "chr7",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr18",
+            "chr3",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr21",
+            "chr4",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chr9",
+            "chrX"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr5",
+            "chr8",
+            "chr9",
+            "chrX"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr14",
+            "chr15",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7"
+          ]
+        }
+      ]
+    },
+    "chrX": {
+      "held_out_chromosome": "chrX",
+      "training_chromosomes": [
+        "chr1",
+        "chr2",
+        "chr3",
+        "chr4",
+        "chr5",
+        "chr6",
+        "chr7",
+        "chr8",
+        "chr9",
+        "chr10",
+        "chr11",
+        "chr12",
+        "chr13",
+        "chr14",
+        "chr15",
+        "chr16",
+        "chr17",
+        "chr18",
+        "chr19",
+        "chr20",
+        "chr21",
+        "chr22"
+      ],
+      "n_test": 965,
+      "inner_folds": [
+        {
+          "validation_chromosomes": [
+            "chr14",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr22",
+            "chr5"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr10",
+            "chr11",
+            "chr12",
+            "chr13",
+            "chr15",
+            "chr16",
+            "chr17",
+            "chr20",
+            "chr21",
+            "chr3",
+            "chr4",
+            "chr6",
+            "chr7",
+            "chr8",
+            "chr9"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr13",
+            "chr16",
+            "chr21",
+            "chr6",
+            "chr8",
+            "chr9"
+          ],
+          "train_chromosomes": [
+            "chr1",
+            "chr12",
+            "chr14",
+            "chr15",
+            "chr17",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr20",
+            "chr22",
+            "chr3",
+            "chr4",
+            "chr5",
+            "chr7"
+          ]
+        },
+        {
+          "validation_chromosomes": [
+            "chr1",
+            "chr12",
+            "chr15",
+            "chr17",
+            "chr20",
+            "chr3",
+            "chr4",
+            "chr7"
+          ],
+          "train_chromosomes": [
+            "chr10",
+            "chr11",
+            "chr13",
+            "chr14",
+            "chr16",
+            "chr18",
+            "chr19",
+            "chr2",
+            "chr21",
+            "chr22",
+            "chr5",
+            "chr6",
+            "chr8",
+            "chr9"
+          ]
+        }
+      ]
+    }
+  },
+  "folds": {
+    "3407": {
+      "chr1": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1809068221,
+        "original_fold_checkpoint_sha256": "8f7406fe5f3a9f48b1a2ded1e5fb9aad662ab73af714fcd0dd43b08fdeb0d392"
+      },
+      "chr2": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 0,
+        "run_seed": 1204400884,
+        "original_fold_checkpoint_sha256": "43c824edef50be13c44eb382bd095bde8a14b16ebb3c5ad24a9532960367d254"
+      },
+      "chr3": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 10,
+        "adapt_epochs": 0,
+        "run_seed": 1649884411,
+        "original_fold_checkpoint_sha256": "5fa0b0fc29d0ecbfd3ecf37268ea478d57d2f9bc4543502ec89fc7fa1c5770e1"
+      },
+      "chr4": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 6,
+        "adapt_epochs": 1,
+        "run_seed": 949852639,
+        "original_fold_checkpoint_sha256": "d6c2504a134f7fb71ef34163b2f647aa823f1a020f30c073d181abf6da229e9f"
+      },
+      "chr5": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 6,
+        "adapt_epochs": 0,
+        "run_seed": 255263482,
+        "original_fold_checkpoint_sha256": "d6dfb92a5b46e432df26a9c85723f08b738820243c7f63aa2ade1be526fda2ad"
+      },
+      "chr6": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 6,
+        "adapt_epochs": 0,
+        "run_seed": 682917844,
+        "original_fold_checkpoint_sha256": "d296c90fb3e3c5994d0db59ece829e9f19cf1eb3dedc2f71acdf708cf6fcc852"
+      },
+      "chr7": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1199074835,
+        "original_fold_checkpoint_sha256": "5a3907fca31a766631c5f10f38b74dcb0a7d96c0f7ef42fffbf68b0afc21a7b8"
+      },
+      "chr8": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 1,
+        "run_seed": 1710201932,
+        "original_fold_checkpoint_sha256": "c51255cb1aa60887dcc45b5aeae16a3f1aa3383edd7af77c1c4466c3bfc9e331"
+      },
+      "chr9": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 512271721,
+        "original_fold_checkpoint_sha256": "66f2b58317892f0ab0306381225cce5488dcca7b29eebb7d51d2d6ad7b1baf0d"
+      },
+      "chr10": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 533388497,
+        "original_fold_checkpoint_sha256": "8db19b932e9ea83fed5704210d6d732d273dc22883af3ca98d9439a6552f569b"
+      },
+      "chr11": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 166758142,
+        "original_fold_checkpoint_sha256": "e9e8410f6461fa91bbff9fb42211ede9e301ad6c1aad9484660674e88a415959"
+      },
+      "chr12": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 6,
+        "adapt_epochs": 0,
+        "run_seed": 1462172834,
+        "original_fold_checkpoint_sha256": "919bf7e934509aafbb5727831ca71d292e86d8c7d88f603a603ea4ac779a6b5c"
+      },
+      "chr13": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 10,
+        "adapt_epochs": 0,
+        "run_seed": 895773156,
+        "original_fold_checkpoint_sha256": "4b124d31fdc8540e2d9a0de02bb9e4651005ba8e3eadd4bbf06637368a3cd8db"
+      },
+      "chr14": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 1273882901,
+        "original_fold_checkpoint_sha256": "902ce978273d1902a0baa7a46f3364b6e5d30df0de81d536b3b1e6c243b11d7f"
+      },
+      "chr15": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 2,
+        "run_seed": 116706434,
+        "original_fold_checkpoint_sha256": "2fd2420a3f21397b8cc3f1a061a65820b6e2b1f6755defd7b0e91a9cea822fc5"
+      },
+      "chr16": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 3,
+        "run_seed": 1831422108,
+        "original_fold_checkpoint_sha256": "342a8c8a7b2919c2c97d7d96215117fa3e9b5f4f900dd496dc89149bea7d95fe"
+      },
+      "chr17": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 1159618586,
+        "original_fold_checkpoint_sha256": "8b991bd71d6b58f3fcc01d6cb75e7f8374889ffaef3227b09730768c27b19ae1"
+      },
+      "chr18": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 248808122,
+        "original_fold_checkpoint_sha256": "6cda1dcffa8628ec3a3117c1944beb8d60a49422bdb3d84918ffd4325db72dc1"
+      },
+      "chr19": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 0,
+        "run_seed": 1352557965,
+        "original_fold_checkpoint_sha256": "e62fb86757f00009ddad2dbe161aae39d6c497657d07af74c76041cd9f0a621a"
+      },
+      "chr20": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 7,
+        "adapt_epochs": 1,
+        "run_seed": 977536597,
+        "original_fold_checkpoint_sha256": "aaabb008f7b015479710bb1bd76b88b8c7aa5092f9fee65f3c24202bde76379a"
+      },
+      "chr21": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 2,
+        "run_seed": 680450001,
+        "original_fold_checkpoint_sha256": "ec11a9d4de922f693550d7e3268b597350eb297236543bb295d961c59971c1d0"
+      },
+      "chr22": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 1,
+        "run_seed": 1266025125,
+        "original_fold_checkpoint_sha256": "d0f3ea3847cf63e97bc137d591d28c5d978ccc61f6935f46322097c994c699f7"
+      },
+      "chrX": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1645963500,
+        "original_fold_checkpoint_sha256": "b1fd17d6d1f38a02151790ed7f043bb19062b48218ba8469eb422530f6917fe2"
+      }
+    },
+    "42": {
+      "chr1": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 0,
+        "run_seed": 1809064856,
+        "original_fold_checkpoint_sha256": "fa407c26ed80d579b930814eb8446290321d585f6866d4e009293e65d5c2f844"
+      },
+      "chr2": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1204397519,
+        "original_fold_checkpoint_sha256": "111f14d98f111db7db6473d0a6a2ac491b8f21488c19c1f8b4750472161e8a22"
+      },
+      "chr3": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1649881046,
+        "original_fold_checkpoint_sha256": "d42200dd63aefe7a502f9c52c07f836470587f5af8975179668908f45e60941c"
+      },
+      "chr4": {
+        "C": 1.0,
+        "rank_weight": 0.1,
+        "warmup_epochs": 7,
+        "adapt_epochs": 1,
+        "run_seed": 949849274,
+        "original_fold_checkpoint_sha256": "913defca69a641fbe1122abeeedf2edbd4a7a3f2c1abb2611d06c6232d68c18e"
+      },
+      "chr5": {
+        "C": 10.0,
+        "rank_weight": 0.1,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 255260117,
+        "original_fold_checkpoint_sha256": "467bb32342c2e7fc74cc04ae739a0a8ac129ac1a91899ab5846e865e64d5fdd7"
+      },
+      "chr6": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 682914479,
+        "original_fold_checkpoint_sha256": "d1655686045178fb8cf69700db2cde9c7fc21787b5ef30e912af73ad6a0d46e5"
+      },
+      "chr7": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1199071470,
+        "original_fold_checkpoint_sha256": "ec234f41733ef8507daa2c879e16bf70c4df68304e9698b4ba88de9bc4f235e2"
+      },
+      "chr8": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1710198567,
+        "original_fold_checkpoint_sha256": "977584491c5917a14b51962f98294d12a2c7472ad035ebd893349451ee8dce8d"
+      },
+      "chr9": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 512268356,
+        "original_fold_checkpoint_sha256": "4ba77ec312f5e97b19f0f0c9d5d43f8512a9f910f657d18f44b2d264a2f23ac5"
+      },
+      "chr10": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 533385132,
+        "original_fold_checkpoint_sha256": "b418771e49aa63de632e7c55ed72d727d854c49c42e23bc637e6f98a66d71c5d"
+      },
+      "chr11": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 10,
+        "adapt_epochs": 0,
+        "run_seed": 166754777,
+        "original_fold_checkpoint_sha256": "96e058e53014cf109046c3ca52700eb3536a77ba20d916b3fb71e5a33dd50676"
+      },
+      "chr12": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 1462169469,
+        "original_fold_checkpoint_sha256": "42abd01c3211a9129613016c5d3441a27b8d4aed3f6197973fbc807ef490d7b3"
+      },
+      "chr13": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 895769791,
+        "original_fold_checkpoint_sha256": "b5e3a57211ef78380bc3720955a37f1ca2e2adb27ff8b023d8fd34804e27b161"
+      },
+      "chr14": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1273879536,
+        "original_fold_checkpoint_sha256": "b08142bfadbc1444563bc97cb918418a18df1d229c9266b9388c63b17653bdd5"
+      },
+      "chr15": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 116703069,
+        "original_fold_checkpoint_sha256": "3c7f4bac0819f75b2645b6c44af95995a45a33b37ff661d261ddc76f35174918"
+      },
+      "chr16": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 1831418743,
+        "original_fold_checkpoint_sha256": "05d1b46902f3d43d0810ee4cf3d3c8adaa4ade1b2fcdd8596992acf60a8d43a3"
+      },
+      "chr17": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 6,
+        "adapt_epochs": 1,
+        "run_seed": 1159615221,
+        "original_fold_checkpoint_sha256": "b32e5b91e8511711645fafa70e0c6c71779a599955a5bc238bb2a1e3d9bf7bb9"
+      },
+      "chr18": {
+        "C": 1.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 248804757,
+        "original_fold_checkpoint_sha256": "c63db15964637000732079a3cc8f4081e8103f225e891adcd22fb32671f63faf"
+      },
+      "chr19": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 1,
+        "run_seed": 1352554600,
+        "original_fold_checkpoint_sha256": "c79edcbd3d633e9c4bddbb436f43fd529869fd5a5a6a9b97a590fb1956cbe372"
+      },
+      "chr20": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 977533232,
+        "original_fold_checkpoint_sha256": "4fcbcfceaa70bf5d766e3dfc2949f479e71864d5af9f073d29c7e9ffb410de98"
+      },
+      "chr21": {
+        "C": 1.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 680446636,
+        "original_fold_checkpoint_sha256": "d0b16495bf05c3460f0d531a55f11131eb00a74e550877ff1b8cc6222f3ff14b"
+      },
+      "chr22": {
+        "C": 1.0,
+        "rank_weight": 0.1,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 1266021760,
+        "original_fold_checkpoint_sha256": "b157819d26ff22f943ffb686fea7dd020b9b604544944032aece65ac16204d6a"
+      },
+      "chrX": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 1645960135,
+        "original_fold_checkpoint_sha256": "17c38665d9775a1d8cc3795ac8b659ba020d204d42b34ae0c37e5a5fc0a92ee3"
+      }
+    },
+    "2026": {
+      "chr1": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 0,
+        "run_seed": 1809066840,
+        "original_fold_checkpoint_sha256": "9aad54d094150d5bb68de637a23c0dcf9a8a1006afda2fb7aaf0dde2cde69aa9"
+      },
+      "chr2": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 0,
+        "run_seed": 1204399503,
+        "original_fold_checkpoint_sha256": "73f93b6f63a990c818ad311a1d0855ba908e1eba6afb7fa6be8ed44187b6ccf4"
+      },
+      "chr3": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1649883030,
+        "original_fold_checkpoint_sha256": "4ce9f87daa89a07da7ffbc907898e565aec5e3dde7997a842a64f7ea628b3491"
+      },
+      "chr4": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 0,
+        "run_seed": 949851258,
+        "original_fold_checkpoint_sha256": "b9171468a7cca3dfe24ec72759dd09a718adfdfcdedae0ebc136f4e41af38968"
+      },
+      "chr5": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 255262101,
+        "original_fold_checkpoint_sha256": "f62ddbd8537342f987b89e2fb7deefb02118a166708ccda207edacee01daecb1"
+      },
+      "chr6": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 682916463,
+        "original_fold_checkpoint_sha256": "d06c8f56af1c17034ac6963c54b01bdc015d2c19f406fe61bbfc93bc3ff90d98"
+      },
+      "chr7": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 1199073454,
+        "original_fold_checkpoint_sha256": "f8b2e35ec0ba36fa71ab3dedd1c5263c1f7fa1a90deb05952da7b06705f680d3"
+      },
+      "chr8": {
+        "C": 10.0,
+        "rank_weight": 0.1,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1710200551,
+        "original_fold_checkpoint_sha256": "61f44ae9024d8a462bd4be331dd39fbc9a9f825d445d9c420e5712ff410d23a1"
+      },
+      "chr9": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 512270340,
+        "original_fold_checkpoint_sha256": "0ff6cfe6adc1c1b10f83dba1d4801ed11226b1ad0d8b67d9101a4c8b00340cd3"
+      },
+      "chr10": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 0,
+        "run_seed": 533387116,
+        "original_fold_checkpoint_sha256": "d72d431d148da2be013f8d925145c7bbd8b8c56582021c3083bac43f994c6910"
+      },
+      "chr11": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 166756761,
+        "original_fold_checkpoint_sha256": "6f57fe9de0864a36e9cb444ec7177f09a669cc658e789720887ac51a653b3aec"
+      },
+      "chr12": {
+        "C": 10.0,
+        "rank_weight": 0.1,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1462171453,
+        "original_fold_checkpoint_sha256": "59686deda4d6eac639a3a3d3d5ad86bbe1a71e64d95df695d2a86da84a772dd5"
+      },
+      "chr13": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 895771775,
+        "original_fold_checkpoint_sha256": "889f650413cfca9e9791a15b6ed8f3c521a935bcbf6ac482e3dec218c1097291"
+      },
+      "chr14": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 0,
+        "run_seed": 1273881520,
+        "original_fold_checkpoint_sha256": "b41feeaf02097e69c25c2f08f94658e22a8bb58dfac55e15cd3b1b712eb56971"
+      },
+      "chr15": {
+        "C": 10.0,
+        "rank_weight": 0.1,
+        "warmup_epochs": 10,
+        "adapt_epochs": 1,
+        "run_seed": 116705053,
+        "original_fold_checkpoint_sha256": "bca7651ef43b90900a201a9ea5a51f4af002690344d5b2bdb27625e8d226a093"
+      },
+      "chr16": {
+        "C": 0.1,
+        "rank_weight": 0.0,
+        "warmup_epochs": 9,
+        "adapt_epochs": 0,
+        "run_seed": 1831420727,
+        "original_fold_checkpoint_sha256": "6e64f23ac175c7cc58fd4a0a6f66309e2e86258f2d00095ba90c6a0d1ebcb538"
+      },
+      "chr17": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 7,
+        "adapt_epochs": 0,
+        "run_seed": 1159617205,
+        "original_fold_checkpoint_sha256": "7d88473f42048ad8c3d999d3b90193476860c71e3acbef0bf75f67677ae80d17"
+      },
+      "chr18": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 248806741,
+        "original_fold_checkpoint_sha256": "0a0fd5a146de55f7e899fc3aaf7bb92a54ef557d4fb5b94582875e5f003ee6da"
+      },
+      "chr19": {
+        "C": 0.1,
+        "rank_weight": 0.1,
+        "warmup_epochs": 10,
+        "adapt_epochs": 0,
+        "run_seed": 1352556584,
+        "original_fold_checkpoint_sha256": "3ff96eddf620990e31ec623b70480117b897e32d33f11d9c3d19c511ac7ef23e"
+      },
+      "chr20": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 1,
+        "run_seed": 977535216,
+        "original_fold_checkpoint_sha256": "e293d3ae02d2db8a6a6a2a2bf5fd7234142a374b09f5e0fd16a8ce065352177f"
+      },
+      "chr21": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 680448620,
+        "original_fold_checkpoint_sha256": "db9ec32406bd82fe1fac7fd258189aaed179beca4ede261d7e5976429a25d2b3"
+      },
+      "chr22": {
+        "C": 10.0,
+        "rank_weight": 0.0,
+        "warmup_epochs": 8,
+        "adapt_epochs": 0,
+        "run_seed": 1266023744,
+        "original_fold_checkpoint_sha256": "d83ec30451b3b8900cc3d94cf9fa04623a68c3881ab33cdfc4fa8544dd2b66ae"
+      },
+      "chrX": {
+        "C": 10.0,
+        "rank_weight": 0.1,
+        "warmup_epochs": 10,
+        "adapt_epochs": 1,
+        "run_seed": 1645962119,
+        "original_fold_checkpoint_sha256": "ddf076ac732846f7e4fe13b51d4f5eaf40658b821b952481a99ef3f6b6057000"
+      }
+    }
+  }
+}

@@ -20,6 +20,7 @@ Thumbs.db
 /results/
 /checkpoints/
 *.h5
+!examples/epi/k562_chrom16/hdf5/chr16.h5
 *.hdf5
 *.hic
 *.bigWig

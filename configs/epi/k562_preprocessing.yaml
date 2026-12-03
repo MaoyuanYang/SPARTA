@@ -1,0 +1,215 @@
+# Run with the preprocessing commit pinned in k562_hdf5_manifest.json. Paths resolve against this file.
+project:
+  name: SPARTA
+  cell_line: K562
+  genome_assembly: hg38
+pipeline:
+  download_missing: false
+resources:
+  histone_genes:
+    path: ../../data/epi/raw/histone_HGNC.tsv
+    url: https://www.genenames.org/cgi-bin/genegroup/download?id=864&type=branch
+    sha256: null
+    source_page: https://www.genenames.org/
+  gencode_gtf:
+    path: ../../data/epi/raw/gencode.v48.annotation.gtf
+    url: https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_48/gencode.v48.annotation.gtf.gz
+    sha256: null
+    source_page: https://www.gencodegenes.org/human/release_48.html
+  cage_peaks_bed:
+    path: ../../data/epi/raw/hg38_fair+new_CAGE_peaks_phase1and2.bed
+    url: https://fantom.gsc.riken.jp/5/datafiles/reprocessed/hg38_latest/extra/CAGE_peaks/hg38_fair+new_CAGE_peaks_phase1and2.bed.gz
+    sha256: null
+    source_page: https://fantom.gsc.riken.jp/5/data/
+  cage_peak_names:
+    path: ../../data/epi/raw/human_phase1and2_CAGE_Peak_name.txt
+    url: https://fantom.gsc.riken.jp/5/datafiles/reprocessed/hg38_latest/extra/CAGE_peaks_annotation/human_phase1and2_CAGE_Peak_name.txt.gz
+    sha256: null
+    source_page: https://fantom.gsc.riken.jp/5/data/
+  cage_annotations:
+    path: ../../data/epi/raw/hg38_liftover+new_CAGE_peaks_phase1and2_annot.txt
+    url: https://fantom.gsc.riken.jp/5/datafiles/reprocessed/hg38_latest/extra/CAGE_peaks_annotation/hg38_liftover+new_CAGE_peaks_phase1and2_annot.txt.gz
+    sha256: null
+    source_page: https://fantom.gsc.riken.jp/5/data/
+  rna_seq:
+    path: ../../data/epi/raw/polyA+_RNA-seq_gene_quantifications_K562_ENCFF068NRZ.tsv
+    url: https://www.encodeproject.org/files/ENCFF068NRZ/@@download/ENCFF068NRZ.tsv
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF068NRZ/
+  atac_peaks:
+    path: ../../data/epi/raw/ATAC_ENCODEStar_peaks_K562_ENCFF333TAT.bed
+    url: https://www.encodeproject.org/files/ENCFF333TAT/@@download/ENCFF333TAT.bed.gz
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF333TAT/
+  reference_fasta:
+    path: ../../data/epi/raw/hg38.fa
+    url: http://hgdownload.soe.ucsc.edu/goldenpath/hg38/bigZips/hg38.fa.gz
+    sha256: null
+    source_page: https://hgdownload.soe.ucsc.edu/goldenpath/hg38/bigZips/
+  hic:
+    path: ../../data/epi/raw/K562_ENCFF616PUW.hic
+    url: https://www.encodeproject.org/files/ENCFF616PUW/@@download/ENCFF616PUW.hic
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF616PUW/
+epigenomic_tracks:
+  ATAC:
+    path: ../../data/epi/raw/ATAC_K562_ENCFF102ARJ.bigWig
+    url: https://www.encodeproject.org/files/ENCFF102ARJ/@@download/ENCFF102ARJ.bigWig
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF102ARJ/
+  CTCF:
+    path: ../../data/epi/raw/CTCF_K562_ENCFF682MFJ.bigWig
+    url: https://www.encodeproject.org/files/ENCFF682MFJ/@@download/ENCFF682MFJ.bigWig
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF682MFJ/
+  RAD21:
+    path: ../../data/epi/raw/RAD21_K562_ENCFF715HLA.bigWig
+    url: https://www.encodeproject.org/files/ENCFF715HLA/@@download/ENCFF715HLA.bigWig
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF715HLA/
+  H3K27ac:
+    path: ../../data/epi/raw/H3K27ac_K562_ENCFF381NDD.bigWig
+    url: https://www.encodeproject.org/files/ENCFF381NDD/@@download/ENCFF381NDD.bigWig
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF381NDD/
+  H3K4me3:
+    path: ../../data/epi/raw/H3K4me3_K562_ENCFF253TOF.bigWig
+    url: https://www.encodeproject.org/files/ENCFF253TOF/@@download/ENCFF253TOF.bigWig
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF253TOF/
+  H3K4me1:
+    path: ../../data/epi/raw/H3K4me1_K562_ENCFF607SUJ.bigWig
+    url: https://www.encodeproject.org/files/ENCFF607SUJ/@@download/ENCFF607SUJ.bigWig
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF607SUJ/
+  H3K27me3:
+    path: ../../data/epi/raw/H3K27me3_K562_ENCFF139KZL.bigWig
+    url: https://www.encodeproject.org/files/ENCFF139KZL/@@download/ENCFF139KZL.bigWig
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF139KZL/
+  H3K9me3:
+    path: ../../data/epi/raw/H3K9me3_K562_ENCFF601JGK.bigWig
+    url: https://www.encodeproject.org/files/ENCFF601JGK/@@download/ENCFF601JGK.bigWig
+    sha256: null
+    source_page: https://www.encodeproject.org/files/ENCFF601JGK/
+outputs:
+  tss_anchors: ../../data/epi/preprocessing/tss_anchors.tsv
+  gene_labels: ../../data/epi/preprocessing/gene_expression_labels.tsv
+  dataset_dir: ../../data/epi/hdf5
+  training_dir: ../../data/epi/preprocessing/native_training
+data:
+  chromosomes:
+  - chr1
+  - chr2
+  - chr3
+  - chr4
+  - chr5
+  - chr6
+  - chr7
+  - chr8
+  - chr9
+  - chr10
+  - chr11
+  - chr12
+  - chr13
+  - chr14
+  - chr15
+  - chr16
+  - chr17
+  - chr18
+  - chr19
+  - chr20
+  - chr21
+  - chr22
+  - chrX
+  max_cage_distance_bp: 256
+  expression_columns:
+    gene_id: gene_id
+    tpm: TPM
+dataset:
+  max_nodes: 400
+  window_bp: 1024
+  regulatory_window_bp: 4000000
+  peak_selection: nearest
+  exclude_promoter_overlaps: true
+  hic_resolution_bp: 5000
+  hic_normalization: SCALE
+  epigenomic_log1p: true
+  expression_log2p1: true
+  expression_zscore: true
+  expression_zscore_ddof: 1
+  n_jobs: 4
+  batch_size: 16
+  compression: gzip
+  compression_level: 4
+model:
+  sequence_channels: 4
+  hidden_dim: 256
+  physics_layers: 4
+  physics_heads: 8
+  dropout: 0.1
+  insulation_projection_dim: 32
+  initial_distance_reference_bp: 10000.0
+  initial_distance_decay: 1.0
+  initial_temperature: 1.0
+  learnable_temperature: true
+training:
+  seed: 3407
+  device: auto
+  batch_size: 12
+  num_workers: 8
+  use_amp: true
+  gradient_clip_norm: 1.0
+  validation_interval: 1
+  resume: true
+  selected_epigenomic_tracks: null
+  train_chromosomes:
+  - chr1
+  - chr2
+  - chr3
+  - chr4
+  - chr5
+  - chr6
+  - chr7
+  - chr10
+  - chr11
+  - chr12
+  - chr13
+  - chr14
+  - chr15
+  - chr17
+  - chr18
+  - chr19
+  - chr20
+  - chr21
+  - chr22
+  - chrX
+  validation_chromosomes:
+  - chr16
+  test_chromosomes:
+  - chr8
+  - chr9
+  stage1:
+    epochs: 50
+    learning_rate: 0.0001
+    weight_decay: 0.0
+    stratified_hic_weight: 1.0
+    global_hic_weight: 1.0
+  stage2:
+    epochs: 30
+    backbone_learning_rate: 1.0e-05
+    readout_learning_rate: 0.0001
+    weight_decay: 0.01
+    stratified_hic_weight: 0.03
+    global_hic_weight: 0.03
+    expression_weight: 1.0
+  scheduler:
+    warmup_fraction: 0.1
+    warmup_start_factor: 0.01
+    minimum_learning_rate: 1.0e-06
+  hic_loss:
+    distance_bins_bp:
+    - 20000
+    - 100000
+    minimum_pairs_per_bin: 30
+    global_minimum_pairs: 100

@@ -1,0 +1,191 @@
+{
+  "preprocessing_commit": "70dbbe61e2c2fdef79858b2f91fc2a7cafc3dcbf",
+  "genome": "GRCh38",
+  "number_of_genes": 19016,
+  "files": {
+    "chr13.h5": {
+      "sha256": "62a2edb24576adac7d15754a90568e6c22d93ff4b4fbe9075ba4e7b87b8439ba",
+      "bytes": 405292546,
+      "gene_count": 313,
+      "gene_id_sha256": "0027d356fc40af00bb15236420e151d12e77f7f887ea7a83bedd31a665037211",
+      "coords_sha256": "572103be64d2be279fd4719485d23d5ef28f91b6989598ffb0ab75aeb32d1656",
+      "mask_sha256": "bb55ab07a3b5d94f37b112c7cad02863abd5187be43a77872dfdaa1a1498eac5"
+    },
+    "chr18.h5": {
+      "sha256": "681a7a500d80d93622e8a02f30cb48ceaabaceb09e06d6da085aec4d4ac8bcab",
+      "bytes": 494891093,
+      "gene_count": 259,
+      "gene_id_sha256": "b8a3c4a26236d42dc62e0b191e60f3cc115debad917b9775e262dc4346d9f953",
+      "coords_sha256": "c1d63f415648d09f2159803b65804af380bdc5b7885f0a354e48722522247785",
+      "mask_sha256": "4fce3bd3ced67d53b7b03cc4802eb7d98b2adf79da94c62279d35c71b182e04d"
+    },
+    "chr21.h5": {
+      "sha256": "5aabc009f792f5d6650923469844a1c7a27c3e29c2aa5353c812c91e13146dbf",
+      "bytes": 726686381,
+      "gene_count": 212,
+      "gene_id_sha256": "e0f2e2d699307d315661e1263f3332c9f28cd2d712d027a8a5956c9fe8172561",
+      "coords_sha256": "63fe50303deb454ec5afce956cf7e9fe38f091b4b08009759896229e199b7460",
+      "mask_sha256": "24f2dede26b68887b941b6b40931109649b50d200bb1e6f856b5aac2db993407"
+    },
+    "chrX.h5": {
+      "sha256": "5b7fd53612653c9165318742b7020931a4c217d4b0dc06590472c3bd29410bf1",
+      "bytes": 1157099987,
+      "gene_count": 822,
+      "gene_id_sha256": "6a838831812e854b12064876d45b26817c1625db89e929b28ab96aa76f53fc1e",
+      "coords_sha256": "d44767eba91937c5e77f246d276f5877b74f7e5ec4b2c8925b42393364295afc",
+      "mask_sha256": "1a3e1e1dfefd729aacf87119a74770dae4df9c04bdda30e1fc9a90585fc9d046"
+    },
+    "chr14.h5": {
+      "sha256": "9b3020632c7b2d4d74f0dda45f22cb29a3ed40fead8f3c3d320d90f2f8b2a087",
+      "bytes": 1270848671,
+      "gene_count": 586,
+      "gene_id_sha256": "f614df29ec170d217f5e40e48fd58cd663bf8d00c666aa948ec58ff9ec5e941a",
+      "coords_sha256": "c1acf0e337ac9b72ab08063055ef36d6d4c1152ab3db06e2fbfed3d4db0688f5",
+      "mask_sha256": "a8a0671dad99f8eb6fc279e96167ec3fde4b942b86a40e26c43170b6a0391b1a"
+    },
+    "chr22.h5": {
+      "sha256": "fbb21e152763b0f3136df08a77ab3d2927c80487a0f7d32388f6209ac0c6a63a",
+      "bytes": 1478021921,
+      "gene_count": 420,
+      "gene_id_sha256": "d4320aa61669e52d30e43d23b35939927021aa7b8c45f6855243371be7fa3c88",
+      "coords_sha256": "2e69b9eda49c39b09f95b9c96f31c9e28308d68c40d6859d11d64049835a7835",
+      "mask_sha256": "308ea8f3f010535794c56ffc660889e0c3e040397a068f9f8a4397e676bca636"
+    },
+    "chr4.h5": {
+      "sha256": "4c8eafbbf8223fcfb303930fa5a21ba19a131b3a68f2db6d86be2d2524fde42c",
+      "bytes": 1519509423,
+      "gene_count": 740,
+      "gene_id_sha256": "bab1f7f82f787bf419b1839d379dccaf874f3c25ad1de7f02b0fe72f26f126b0",
+      "coords_sha256": "9ac0e548de61dfcf8d211953cc5b723c2682a520be20f2832b241696ecf46b64",
+      "mask_sha256": "3f599c2040196678d59e69c93684ba6fe384fad8010eaa82cae534d8204b5c97"
+    },
+    "chr20.h5": {
+      "sha256": "6693e86b32f84aa04950e6eb7c55910ecead39d9d255341de705f3202b08e806",
+      "bytes": 1561426812,
+      "gene_count": 520,
+      "gene_id_sha256": "f54f184d05e4e897ad4e3dfa6abc36fde7229538f3490c2572fec38c0b0cc919",
+      "coords_sha256": "6d6f32e2c7e8a897c42d79e8f11f1d10af7ac6d9289ac08281f8188a3a35d3c7",
+      "mask_sha256": "2c65316dcd07133b141b51d8492c2f8c57563c8e48c3a63c189127dcb4b4cbd0"
+    },
+    "chr8.h5": {
+      "sha256": "a44ac7472d13f3ae42e8a365d5b1f8c348ac6351e027d49842a2dd8b858ff0a3",
+      "bytes": 1607364117,
+      "gene_count": 672,
+      "gene_id_sha256": "4fb593ec8238f0c15b92111a312748f42dd7618dd43ac32e14d0e58813b015ad",
+      "coords_sha256": "0fdf5a5b9e0090736f0c3ce75d746be9a1842b259da14686bc9ab1bba3454eda",
+      "mask_sha256": "ddfc17ab78f900f7d18bdee67a6ef7ca0fc1c25a2506f737f8d3dfdf938a1ccb"
+    },
+    "chr15.h5": {
+      "sha256": "9b9d59dac92a8aecec569065d218a1edb5033b47553ab450edcd14eed6ae83b5",
+      "bytes": 1674497802,
+      "gene_count": 566,
+      "gene_id_sha256": "1271d0df7ed23c84885d5a6dbd674ea247d639f7c27e90066a31252091266cc4",
+      "coords_sha256": "c1d2bc0c7f1ef4b772a1b81cf1a47e29a78f2d0ec66bccf8b82481f30c03bec0",
+      "mask_sha256": "078d1492d0cd0a07602667cd9380d03481342fba9a54cda5f4c9fbe9afbdceb9"
+    },
+    "chr10.h5": {
+      "sha256": "403d8cfee2dad84c8f2b823b938b0badc3951407539f71446203ada40155d2e4",
+      "bytes": 1768959475,
+      "gene_count": 706,
+      "gene_id_sha256": "1cd437ae3463ef0e5f6360b8b70181c8e0064fc84dc7cdec244d355251b9f3c1",
+      "coords_sha256": "bd947c31faa1f571d649a17cce7c25ebe6a4748e1cc312db5a80158447e02e87",
+      "mask_sha256": "430aaa7b4034306eb111e0fb2d0074c8fa58be7f0d02d6461548efb3fb292776"
+    },
+    "chr9.h5": {
+      "sha256": "d4404a00d23f077d1f27a0bad61180173d76fa252a1448b6353e1ee06b1ffabd",
+      "bytes": 2150590299,
+      "gene_count": 745,
+      "gene_id_sha256": "338e8386db22e96c761b153416c1c43f21a1d19f5c8ae41ce0f499dc59425861",
+      "coords_sha256": "20004ab35b8f7a3c05f1118af87d36b2105d4fd500297982c5d5f4ada4ea6ada",
+      "mask_sha256": "8ff266281fc74ec712f672947843e7021b6eee5655518bc874a5c6c1b3edfce0"
+    },
+    "chr5.h5": {
+      "sha256": "4b0ed74c2cd6ba358a2164cf2568863656aa657a4e5d946bc30ecbc9df6f6bff",
+      "bytes": 2271442950,
+      "gene_count": 856,
+      "gene_id_sha256": "5c21ae2d83e4d760872c533a00cf3de60c29e97841bbf496293c597964560185",
+      "coords_sha256": "231744846ba35905a555cc7658d8a1be06c8fc9e1d1bf34873ec0bc9fc0a6d79",
+      "mask_sha256": "95535c555d51976f24e652914c54387104b151c1328c0ed9ff9b98de2cf83b04"
+    },
+    "chr16.h5": {
+      "sha256": "e5c49eb0aaa8cbfaa62598730638d798045fa4d6575c1744e193fb9019466c8a",
+      "bytes": 2747629557,
+      "gene_count": 812,
+      "gene_id_sha256": "95d2979315461467bdfd730641439dad0318c032000e648d7967b18cd52406a5",
+      "coords_sha256": "61e2b0020b641bb398d92016ddaf6f964d91c5eab99237e43f1b2d7cfa8b9069",
+      "mask_sha256": "f7f76442c91074c68584fab418f95a565e59b8ad5316bec6b23b0c77bf6bad95"
+    },
+    "chr3.h5": {
+      "sha256": "9e82c0dcedf85faf2d52c50051c2a52bd37df4eb414af00df000ac56a70b683a",
+      "bytes": 2838015815,
+      "gene_count": 1029,
+      "gene_id_sha256": "e77ffee648a85c7506bf811970e33f85f7e239aee97a834a77f7a73ef53b8317",
+      "coords_sha256": "1a5ac5de2200056d718e974c85c16b8f38764f7422d55a5c162f892b245e7aa9",
+      "mask_sha256": "4c936e4e61e50385e62e788087d6ad4b8b7487047f9ff138a811b42e0153e270"
+    },
+    "chr12.h5": {
+      "sha256": "cd3ffc9a28773f6ab026748c4f99a9e1bb57d983f555facdbcd6a40defc87449",
+      "bytes": 2983812383,
+      "gene_count": 991,
+      "gene_id_sha256": "c7c24b8d94f632589ed0f819b373cfd21a5a93e657789e56bcbf6da7c46c599b",
+      "coords_sha256": "e7ca0ae48640cf039c925e8833a838783efc46922844875e1bb137e892d8c89e",
+      "mask_sha256": "7625682a4f04fafd5aeb5579f0124929eba50a3b5c97a6519067bd8ed9fc7e46"
+    },
+    "chr7.h5": {
+      "sha256": "f776299d27c0409a12f14473344a8a689a65021601c5a9e40957d3ab0168750c",
+      "bytes": 3021072412,
+      "gene_count": 877,
+      "gene_id_sha256": "78fec985402aeabb8097e26f3708e0cfb0ad6837f9065a2f01cd693fed87c09b",
+      "coords_sha256": "2650dc619489d5d08c28ebb8e9f83d6ae5647deb6a83341d11dd9b97c5dfe613",
+      "mask_sha256": "2eb2c2f7aa5316a1ea52310e1aa41284489cafcdeb472dce2e4cbc23fb752ef8"
+    },
+    "chr2.h5": {
+      "sha256": "c41691cb350bc83a8a1aba5141d3c78ad9b63ca6873e1c2c73f5d8fe90aa073f",
+      "bytes": 3115243715,
+      "gene_count": 1210,
+      "gene_id_sha256": "0c74a36e1533e1f6feb88eb92467c9ba0c304ef45bdb7e63f1c1e8b63f2e187d",
+      "coords_sha256": "5db29629891eca7e05da59860664107b2ae595e8d99eb59658bc6bedeadbf27e",
+      "mask_sha256": "321f8b3e10da59b89ac7c124bc047f69709c9bcd66971a6aaa7cee05f271f379"
+    },
+    "chr6.h5": {
+      "sha256": "4a9c50ec62c5941cf6b7109a35af5d4f0ca78d4b2ca1ea2e9f3dab5108c4be9c",
+      "bytes": 3320440827,
+      "gene_count": 941,
+      "gene_id_sha256": "ed64df705e204af3ce96c5054995ba849f164806e6b6048f1550b2320b75e327",
+      "coords_sha256": "f9cf953d7fa8d6c071199cddc0104d613b385bf1aa81b9aff24887ef2b7dcfdd",
+      "mask_sha256": "482accb88ebf9b55b7dd1207b3faa161b640424566637d1af8233d6998df6fa8"
+    },
+    "chr17.h5": {
+      "sha256": "9590ef1261c6e5b812ca7cbdbd77c8ac30df7cf41fcc02f383c25eeb195ddc16",
+      "bytes": 3953981143,
+      "gene_count": 1131,
+      "gene_id_sha256": "0859b175e6a73cac5fc8ebc30d9b263d3d8c91b70f8ff21a6030e0216f3d4590",
+      "coords_sha256": "c44ff84649d4382cd724446cedbc38d9b068c23700c32bd31f1d87ce1c6ef7de",
+      "mask_sha256": "2eccc5f1736f26ac1bdbb86a207f744c6c0a31b6a427a6288ea70a09d88aeb38"
+    },
+    "chr11.h5": {
+      "sha256": "fc8f538d5a5176721701e641941d9fa09d272b95d9b91510cd954d53ac593726",
+      "bytes": 4104689595,
+      "gene_count": 1263,
+      "gene_id_sha256": "7ba7abce7fabb4b54acc43315958c4052d4d779f506cb7efdc2e532c192d6b22",
+      "coords_sha256": "5d2a3ff87eb00c0081d3e81a2e4d4690395f275317e0ee09518aced0999d8ebe",
+      "mask_sha256": "184db1992579cfb7d7d9f8e28ac157e645ca2ba8dd5661a3f2b2a4c170c339f9"
+    },
+    "chr19.h5": {
+      "sha256": "fee66ee9380fa039c35319f72d2f97d0d385ad2c66f19e6027d7c144af673a6e",
+      "bytes": 5461142386,
+      "gene_count": 1378,
+      "gene_id_sha256": "466edffad859b99a35ef42f3b9aab51495af2986f23b473a2b18fc01daea102d",
+      "coords_sha256": "ffe14905560e60568d436d23e7d58839790ca6af3999405b96e03e2648929c76",
+      "mask_sha256": "89457c47f484c5057ef81339eafee07413e17d987ff1c1972b431419a5116cdc"
+    },
+    "chr1.h5": {
+      "sha256": "4492046177c06b1da00d4185634322a5c0fce4b08e506b80fcfa0d8fec0f0577",
+      "bytes": 7743564157,
+      "gene_count": 1967,
+      "gene_id_sha256": "4b76adad294c3e860d899892c0300f2bab4a1879a7cf11f89563476be3d9d787",
+      "coords_sha256": "9e27b1ac84482b9bba18b44e96b89cb690545f34ccfa645ab97398ccc49cc9b7",
+      "mask_sha256": "cda1daacd4a0ef09acf318d364fc4eaa178e4d52daea000cf767e4ad8d74dd6c"
+    }
+  }
+}

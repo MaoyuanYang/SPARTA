@@ -9,6 +9,12 @@ gene expression from DNA sequence, epigenomic profiles, chromatin accessibility,
 and chromatin conformation. The implementation follows the terminology and
 two-stage optimization strategy described in the accompanying manuscript.
 
+**SPARTA-EPI** scores enhancer–promoter pairs using SPARTA representations,
+pair-level features and measured K562 Hi-C. The [SPARTA-EPI guide](docs/SPARTA-EPI.md)
+covers feature preparation, training, scoring new pairs and reproducing the
+distance-stratified and per-screen evaluations in Fig. 6 and Supplementary Table S4.
+It includes the published fold settings and out-of-fold scores.
+
 ## Highlights
 
 - Configuration-driven data curation, dataset construction, training, and test
@@ -29,7 +35,7 @@ two-stage optimization strategy described in the accompanying manuscript.
 .
 |-- configs/                 Reproducible experiment configurations
 |-- docs/                    Data and configuration documentation
-|   `-- Supplementary_Table_S1.xlsx   Accessions and download URLs for all cell lines
+|   `-- Supplementary_Table_S1.xlsx   Accessions and download URLs (Table S5 in the revision)
 |-- scripts/                 Direct command-line entry point
 |-- src/sparta/
 |   |-- data/                TSS curation, expression labels, and HDF5 datasets
@@ -229,7 +235,7 @@ held-out test predictions.
 ## Development
 
 ```bash
-python -m pip install -e ".[dev]"
+python -m pip install -e ".[dev,epi]"
 ruff check .
 ruff format --check .
 pytest
