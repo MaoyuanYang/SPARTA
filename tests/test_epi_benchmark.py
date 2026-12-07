@@ -133,7 +133,7 @@ def test_single_seed_metrics_and_legacy_wide_input(tmp_path):
 def test_incomplete_or_invalid_score_rejected(tmp_path, bad_score):
     path = tmp_path / "predictions.tsv"
     path.write_text(f"name\tfold_chromosome\tscore_3407\na\tchr1\t{bad_score}\n")
-    with pytest.raises(ValueError, match="complete|finite"):
+    with pytest.raises(ValueError, match=r"complete|finite"):
         load_predictions(path)
 
 
