@@ -35,28 +35,38 @@ python -m sparta.epi.evaluate --config configs/epi/k562.json \
   --predictions examples/epi/k562_oof.tsv.gz --output data/epi/metrics.tsv
 ```
 
-Each score column corresponds to one SPARTA seed. For each pair the EPI model
-was fitted with that pair's target chromosome held out. The evaluator joins
-predictions to labels by the public pair ID, checks the held-out chromosome
-and retains pairs without an eligible distal node (score zero). It calculates
-the metrics separately for each seed and then reports their arithmetic mean.
+Fig. 6b,c and Supplementary Table S4 use the SPARTA backbone trained with
+seed 3407. Each pair was scored by the EPI model fitted with the target gene's
+chromosome held out. The evaluator joins `score_3407` to labels by the public
+pair ID, checks the held-out chromosome and retains pairs without an eligible
+distal node (score zero). AP denotes average precision, reported as auPRC in the paper.
 
-| Published measurement | Three-seed mean |
+| Measurement | Seed 3407 |
 | --- | ---: |
-| AP, ≤10 kb | 0.872950 |
-| AP, >10 to 50 kb | 0.765468 |
-| AP, >50 to 100 kb | 0.733449 |
-| AP, >100 kb | 0.308115 |
-| Mean top-*n* recall | 0.701503 |
-| AP, Gasperini2019 | 0.728028 |
-| AP, Nasser2021 | 0.613115 |
-| AP, Schraivogel2020 | 0.439644 |
+| AP, ≤10 kb | 0.869950 |
+| AP, >10 to 50 kb | 0.771295 |
+| AP, >50 to 100 kb | 0.739871 |
+| AP, >100 kb | 0.339339 |
+| Mean top-*n* recall | 0.707367 |
+| AP, Gasperini2019 | 0.735371 |
+| AP, Nasser2021 | 0.644785 |
+| AP, Schraivogel2020 | 0.351815 |
 
 For top-*n* recall, *n* is the number of positives for the gene. The evaluator
 averages recall over the 127 genes with both positive and negative tested pairs.
-Ties crossing the cutoff receive fractional credit. Per-seed values and
-subset sizes are in [the expected output](../examples/epi/k562_expected_metrics.tsv).
-These scores reproduce the SPARTA-EPI series in the figures and table.
+Ties crossing the cutoff receive fractional credit. See the
+[expected output](../examples/epi/k562_expected_metrics.tsv) for full precision
+and subset sizes. With the benchmark downloaded and pytest installed, run
+`python -m pytest tests/test_epi_benchmark.py` to check all eight values.
+Set `SPARTA_EPI_BENCHMARK` if the benchmark file is at a different path.
+
+The evaluator selects one backbone seed per run. It defaults to the first
+entry in the configuration's `seeds` list, or 3407 with `--benchmark`.
+Use `--seed N` to select `score_N` from a wide table or the rows with
+`seed=N` from per-fold files. The
+[v1.0.0 archive](https://github.com/MaoyuanYang/SPARTA/tree/sparta-epi-v1.0.0)
+retains the additional seeds and their across-seed mean. To compare that
+archive with the paper, use its `seed_3407` metrics column.
 
 ## 2. Score three real K562 pairs
 
@@ -158,23 +168,22 @@ transformations and their order.
 
 The measured-Hi-C model reused the fold-specific settings selected by inner
 validation for the original EPI experiment. Adding measured contacts was
-followed by a refit on the eligible training chromosomes. The 69 recorded
-settings are in [`k562_folds.json`](../configs/epi/k562_folds.json). They
-specify the logistic regularization, ranking-loss weight, warm-up and adapter
-epochs and run seed for each backbone–chromosome combination. The released
-training command consumes them directly.
+followed by a refit on the eligible training chromosomes. The 23 entries in
+[`k562_folds.json`](../configs/epi/k562_folds.json) specify logistic regularization,
+ranking-loss weight, warm-up and adapter epochs and an EPI `run_seed` for
+each chromosome. The training command uses each fold's recorded initialization
+seed with the same seed 3407 SPARTA backbone.
 
 With all K562 inputs in place, run one fold by adding `--fold chr16` to the
-training command. Omit that flag to refit all folds for a seed:
+training command. The following commands refit all 23 folds and evaluate
+their combined predictions:
 
 ```bash
-for seed in 3407 42 2026; do
-  python -m sparta.epi.prepare --config configs/epi/k562.json --seed "$seed" \
-    --contact-features examples/epi/k562_measured_contacts.tsv.gz
-  python -m sparta.epi.training --config configs/epi/k562.json --seed "$seed"
-done
+python -m sparta.epi.prepare --config configs/epi/k562.json --seed 3407 \
+  --contact-features examples/epi/k562_measured_contacts.tsv.gz
+python -m sparta.epi.training --config configs/epi/k562.json --seed 3407
 python -m sparta.epi.evaluate --config configs/epi/k562.json \
-  --predictions data/epi/outputs/predictions --output data/epi/refit_metrics.tsv
+  --predictions data/epi/outputs/predictions/seed_3407 --output data/epi/refit_metrics.tsv
 ```
 
 Refits write new checkpoints and fold predictions under `paths.output_dir`.

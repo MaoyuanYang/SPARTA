@@ -13,7 +13,9 @@ two-stage optimization strategy described in the accompanying manuscript.
 pair-level features and measured K562 Hi-C. The [SPARTA-EPI guide](docs/SPARTA-EPI.md)
 covers feature preparation, training, scoring new pairs and reproducing the
 distance-stratified and per-screen evaluations in Fig. 6 and Supplementary Table S4.
-It includes the published fold settings and out-of-fold scores.
+The paper's SPARTA-EPI results use the seed 3407 backbone. The repository
+includes its 23 chromosome-specific settings and 10,356 out-of-fold scores.
+Recalculating the eight reported metrics requires no model checkpoints.
 
 ## Highlights
 

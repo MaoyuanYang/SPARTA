@@ -2,7 +2,7 @@
 
 `k562.json` defines the inputs, data paths and training settings for SPARTA-EPI. The default data root is `data/epi/` in this repository. The `--data-root` option overrides it. The paths for the pairs, processed chromosome files, measured contact map, backbones and fold models are relative to that root.
 
-`k562_folds.json` contains the 23 chromosome splits and the 69 sets of fitted-run parameters. For each outer test chromosome, it records the training chromosomes and the three inner chromosome splits used for selection. Each backbone seed and test chromosome has its own logistic regularization, ranking-loss weight, warmup and adaptation epoch counts, and initialization seed. The measured-Hi-C model reused the choices from the corresponding inner validation of the original EPI model, then refit with measured Hi-C on the outer training chromosomes. An adaptation count of zero is a selected outcome.
+The K562 benchmark uses SPARTA backbone seed 3407. `k562_folds.json` records the 23 outer chromosome splits and the three inner validation folds for each split. Each held-out chromosome has its own logistic regularization, ranking-loss weight, warmup and adaptation epoch counts, and EPI initialization seed (`run_seed`). Keep these fold-specific seeds unchanged. The measured-Hi-C model reused the settings selected without measured Hi-C and was refitted on the outer training chromosomes. Zero adaptation epochs keep the backbone frozen throughout training.
 
 ## Native K562 inputs used for the benchmark
 
@@ -26,4 +26,6 @@ The K562 backbone input pipeline uses Hi-C accession [ENCFF616PUW](https://www.e
 
 ## Fitted weights
 
-`k562_weights_manifest.json` identifies the three frozen backbone parameter sets, their model configurations, and the 69 seed-by-chromosome fold models. It records a SHA-256 digest for each checkpoint or configuration file as well as the identifiers of the original backbone checkpoints. Use a fold model together with the backbone from the same seed. For the benchmark, each prediction uses the fold that held out the target gene's chromosome.
+`k562_weights_manifest.json` identifies the seed 3407 backbone, its model configuration and the 23 SPARTA-EPI fold models. It lists the SHA-256 digest of each file and the original backbone checkpoint. Use the fold that held out the target gene's chromosome. Recalculating metrics from the included scores requires none of these weights.
+
+To refit another backbone, supply its own checkpoint, configuration and matching fold settings. To evaluate existing predictions from another seed, use `--seed` with its scores. The evaluator does not require fold settings or weights.

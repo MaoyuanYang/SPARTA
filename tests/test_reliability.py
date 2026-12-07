@@ -415,7 +415,7 @@ def _assert_nested_equal(first, second):
         assert first.keys() == second.keys()
         for key in first:
             _assert_nested_equal(first[key], second[key])
-    elif isinstance(first, (list, tuple)):
+    elif isinstance(first, list | tuple):
         assert len(first) == len(second)
         for a, b in zip(first, second, strict=True):
             _assert_nested_equal(a, b)

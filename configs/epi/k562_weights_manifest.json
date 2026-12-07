@@ -1,9 +1,7 @@
 {
   "model": "SPARTA-EPI",
   "seeds": [
-    3407,
-    42,
-    2026
+    3407
   ],
   "folds_per_seed": 23,
   "backbones": {
@@ -11,16 +9,6 @@
       "original_checkpoint_sha256": "6ce087bd9f0b3b97c01dc5ccfbe80f667906c4913b986655e39e36228b45d195",
       "model_state_file": "backbones/seed_3407/backbone.pt",
       "model_config_file": "backbones/seed_3407/model.json"
-    },
-    "42": {
-      "original_checkpoint_sha256": "5879c219b9ca57a3c1bdc0f2e87617b0a98fc6b6b56043f0e1947d5775b55287",
-      "model_state_file": "backbones/seed_42/backbone.pt",
-      "model_config_file": "backbones/seed_42/model.json"
-    },
-    "2026": {
-      "original_checkpoint_sha256": "9e28eb9902ae094b36404cf5ac2898c13bcf57dba73de6a577be4d874e0ef072",
-      "model_state_file": "backbones/seed_2026/backbone.pt",
-      "model_config_file": "backbones/seed_2026/model.json"
     }
   },
   "files_sha256": {
@@ -48,57 +36,7 @@
     "fold_models/seed_3407/chr20.pt": "0121a47afc752183e1cf76eb798087c4731b786ad3b52468e930a7f1e71f1f37",
     "fold_models/seed_3407/chr21.pt": "660085446e45025fe47b770e1128b69d7eb9e3c7b8cea3933f776a64d4e5bce9",
     "fold_models/seed_3407/chr22.pt": "741b5113bd6f223dec4b59ba49ade9f5150bd299ec552bea6858b7c0582620e6",
-    "fold_models/seed_3407/chrX.pt": "c51ebaf3fd85673b232875fa5c612255967e4bb18ed41f2a62e5455252b2cd8b",
-    "backbones/seed_42/backbone.pt": "7d7664aa44260552ffcb5cf482360cd71c74713ba9e37114f410a0609201e1f6",
-    "backbones/seed_42/model.json": "5edabe06b51c09ea671c322a32ee3913c5c22040b03720383694df2c1b643e04",
-    "fold_models/seed_42/chr1.pt": "412230f043e167701829546c39ce3760940de0869f161c9c6ff752ad3f4aa888",
-    "fold_models/seed_42/chr2.pt": "d3f1ac1a51da9e564271b255e7e485860cfd11f4d4b73a0826e7e449b2e9d579",
-    "fold_models/seed_42/chr3.pt": "30726f927be81afbe9a3fe0dbd9c90ce49cd9f98fc94b7b2a6d78035ec895410",
-    "fold_models/seed_42/chr4.pt": "64aee124a13a0d0f4f8936f3cd8a3e375d3b4c91ab6b94ad479a960fd1b086c0",
-    "fold_models/seed_42/chr5.pt": "fa61f57e39ad5ed8ffc601f9bc41da8875c5fb2c899eb19f0367d322eb907ba0",
-    "fold_models/seed_42/chr6.pt": "e3525309d9ef7fee494296cfc83d80d78ff692f0316f6d4fa651f5de889341e1",
-    "fold_models/seed_42/chr7.pt": "c07cbc3d28ece0239fd1d30c509873b5d7b9a9165360189aa353c08bf15f45c8",
-    "fold_models/seed_42/chr8.pt": "ae4c01d2379f342401904655c81b101e00f521e53d0e97bcf85e55355667fcad",
-    "fold_models/seed_42/chr9.pt": "1697b215bb246408235e741483390115b166c723ced4fb4bb24c3a3bd9ec0b21",
-    "fold_models/seed_42/chr10.pt": "b4be5bb3881bb7e9ea282041b357f2790bb76eef2d8ae1f7fc423386409b731a",
-    "fold_models/seed_42/chr11.pt": "c5bab3d6b339aba0fcf4820b6bdc34f4f7ae4427f55de18eb66ea527ed98ceae",
-    "fold_models/seed_42/chr12.pt": "23916157819e269c872b4a05161ad6b1ebcf2810fa2693dd710c766ac9ba35c9",
-    "fold_models/seed_42/chr13.pt": "bef6431632ffdd9c19943c77939a83bd111dd4ada4571df21ab49756cefa93c2",
-    "fold_models/seed_42/chr14.pt": "174bcee44229b78fc7188dabd0c985862bed2fbe45ba090b4aa85d4e7e924c3a",
-    "fold_models/seed_42/chr15.pt": "0dcc16cc0492654229f8cfddd04cdb7272ceb8cd931d9f4a38b73ff78a86488e",
-    "fold_models/seed_42/chr16.pt": "768470844fe00e997a9e2511d0b00e640a6ba7d4de6e178ae7659fb005413c5b",
-    "fold_models/seed_42/chr17.pt": "e4ca5f50decf618a63c481e2a53cf86bb677bf1473688d14a75fbb232ce28f0b",
-    "fold_models/seed_42/chr18.pt": "0b46f06e8d7bc7f1f6a569e5ee4fba0efea125c92172a900721f887a857151cd",
-    "fold_models/seed_42/chr19.pt": "ac7d2111932e604b86b95b83572c485ebb6654a998c830f05ae8e6e8381a94f7",
-    "fold_models/seed_42/chr20.pt": "3e44d76f69b0befa59943972f70ad965bcc5b72ad4e9d11a103d645db0ddcfbb",
-    "fold_models/seed_42/chr21.pt": "2dfbf733fcc73d620bc9ee60311ee58e6c9c668c007177de8665354efd746d1b",
-    "fold_models/seed_42/chr22.pt": "47fb8915b6c375d71b9cea218cddd4f834a6db416d775e101781217d655a96fa",
-    "fold_models/seed_42/chrX.pt": "7cb5a65b7663ed570f6f12baf8a10eea49231c55bd04b28d0cb020029c0b13ff",
-    "backbones/seed_2026/backbone.pt": "f9127aa2c6995cbca220a67f887212bed69361c7d52ded6dd157f4902f1bb6d0",
-    "backbones/seed_2026/model.json": "5edabe06b51c09ea671c322a32ee3913c5c22040b03720383694df2c1b643e04",
-    "fold_models/seed_2026/chr1.pt": "eb6bb18e1ed698462961ed8cfd0d42e5e528b8c5c10b6aa25d136c50e5322d09",
-    "fold_models/seed_2026/chr2.pt": "1e354ea4b7163792072f5a45174edbbb5a0ffd66d392b80f8fad3f2588065e38",
-    "fold_models/seed_2026/chr3.pt": "34f0cd649e4e6b4ea4bc59436e26dce39cfc1fa66158440bab97d830ce092fd2",
-    "fold_models/seed_2026/chr4.pt": "5021fde8868980de790300908e8fefc9b2deb12c814a9e6dba9eb64fddf18b1f",
-    "fold_models/seed_2026/chr5.pt": "e752e0225f2ac3253d3c3150cffd9893d64224274888d193222d11769133e02f",
-    "fold_models/seed_2026/chr6.pt": "7966e1dad4862248e200feb3dfd0f93259e75b4096ef2d382486466e6e790786",
-    "fold_models/seed_2026/chr7.pt": "ded3ac9ce76d643d43b6df3ccd3f88159cfaf01fa268a38d9876e1c4e92a3d18",
-    "fold_models/seed_2026/chr8.pt": "da07af8bc3b289562778a6a8ae00001c6881fc2561090d7886a130592410db17",
-    "fold_models/seed_2026/chr9.pt": "5996be29cd448518321369b1385c14149672047ae4cd9b899ac8cd23c937bae0",
-    "fold_models/seed_2026/chr10.pt": "e7e17f5deea7b645a1f946129088207ecef9ded93d74d17bd45a279b07501588",
-    "fold_models/seed_2026/chr11.pt": "82beaf3533775b3071fffbdf71b96dacd16c418baa5f2001542e599d23b12eb4",
-    "fold_models/seed_2026/chr12.pt": "fe7997c286d5eae5207bb69d2f5c7815d0c32f511147fd960865144aaa6d3226",
-    "fold_models/seed_2026/chr13.pt": "180cb226c95defc481db8cf797245ba2f441f520e73d51f52160a75cddfd15f9",
-    "fold_models/seed_2026/chr14.pt": "18771324776800b1f5808e80d9233649e1eb913735c2ce6c5096aee4ec10f928",
-    "fold_models/seed_2026/chr15.pt": "c1bdec3934f5e4aafb722153261224176251fab669e2bdaaf7585114d31add7e",
-    "fold_models/seed_2026/chr16.pt": "330d50d3121bd1856d613208c1c209c9c2a56c158b4b88914a923f70a1bbdc53",
-    "fold_models/seed_2026/chr17.pt": "beb8af9df461d6e25997b8da190cad15507d7f49a9a47e13128f6fc37e693e2b",
-    "fold_models/seed_2026/chr18.pt": "c52a5d26f311010fb6045f898079b07baa45299f2434dc2741db2672f80f7da1",
-    "fold_models/seed_2026/chr19.pt": "e35132a9c5f4d4276a86cfd43ea54ab6b5ac2eacf5816298b17e401960395cd9",
-    "fold_models/seed_2026/chr20.pt": "ad00cd8c6a4cf14bbe5fd5d298bc094e884cb36d1bf32fe147ae1ea3eda3aefb",
-    "fold_models/seed_2026/chr21.pt": "7ddbc1c3aa9e99cb0d248630de4e2e04d9549e64232809051d439c40e9fe2619",
-    "fold_models/seed_2026/chr22.pt": "ea12234c3a19ef189651f032262557c58b687858a1801290b0b47bc2e710bb3c",
-    "fold_models/seed_2026/chrX.pt": "2bd4f96ce2f7a305b184d16d7ff3a0dd4b7fed9fd1bddc2ba56e3d48afc30e0d"
+    "fold_models/seed_3407/chrX.pt": "c51ebaf3fd85673b232875fa5c612255967e4bb18ed41f2a62e5455252b2cd8b"
   },
   "benchmark": {
     "sha256": "9eddfe18f6797ba33db8ba7e75378cc6af6b79cbb83f62d470c6e0cefed79405",

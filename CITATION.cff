@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "If you use SPARTA, please cite the associated manuscript and this software."
 title: "SPARTA: Spatial and Physics-Aware Regulatory Transformer Architecture"
 type: software
-version: 1.0.0
-date-released: 2026-07-20
+version: "1.0.1"
 license: MIT
 authors:
   - family-names: Yang

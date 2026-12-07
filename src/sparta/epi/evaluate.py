@@ -7,42 +7,46 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import average_precision_score
 
-SEEDS = (3407, 42, 2026)
+DEFAULT_SEED = 3407
 BENCHMARK_COLUMNS = ("name", "chrTSS", "measuredGeneEnsemblId", "Dataset", "Regulated", "distanceToTSS")
-SCORE_COLUMNS = [f"score_{seed}" for seed in SEEDS]
 
 
 def read_table(path):
     return pd.read_csv(path, sep="\t", float_precision="round_trip")
 
 
-def load_predictions(path):
-    """Accept the released wide table or per-fold long tables from training."""
+def load_predictions(path, seed=DEFAULT_SEED):
+    """Read one backbone seed from a wide score file or long per-fold predictions."""
     files = sorted(p for p in path.rglob("*") if p.name.endswith((".tsv", ".tsv.gz"))) if path.is_dir() else [path]
     if not files:
         raise ValueError(f"No TSV predictions found in {path}")
-    table = pd.concat([read_table(p) for p in files], ignore_index=True)
-    if {"name", "fold_chromosome", "seed", "score"}.issubset(table.columns):
-        if table.duplicated(["name", "seed"]).any() or set(table["seed"]) != set(SEEDS):
-            raise ValueError("Expected one prediction per pair per published seed")
-        table = table.pivot(index=["name", "fold_chromosome"], columns="seed", values="score")
-        table.columns = [f"score_{seed}" for seed in table.columns]
-        table = table.reset_index()
-    required = ["name", "fold_chromosome", *SCORE_COLUMNS]
-    if not set(required).issubset(table.columns):
-        raise ValueError(f"Missing prediction columns: {set(required) - set(table.columns)}")
-    table = table.loc[:, required]
+    score = f"score_{seed}"
+    required = ["name", "fold_chromosome", score]
+    frames = []
+    for file in files:
+        frame = read_table(file)
+        if {"seed", "score"}.issubset(frame.columns):
+            if frame["seed"].isna().any() or score in frame:
+                raise ValueError(f"Missing or ambiguous seed in {file}")
+            frame = frame.loc[frame["seed"] == seed].rename(columns={"score": score})
+        missing = set(required) - set(frame.columns)
+        if missing:
+            raise ValueError(f"Missing prediction columns in {file}: {sorted(missing)}")
+        frames.append(frame.loc[:, required])
+    table = pd.concat(frames, ignore_index=True)
+    if table.empty:
+        raise ValueError(f"No predictions for seed {seed}")
     if table["name"].duplicated().any() or table.isna().any().any():
         raise ValueError("Pair IDs must be unique and scores and fold assignments must be complete")
-    values = table[SCORE_COLUMNS].to_numpy(dtype=float)
+    values = table[score].to_numpy(dtype=float)
     if not np.isfinite(values).all() or (values < 0).any() or (values > 1).any():
         raise ValueError("Expected finite probabilities in [0, 1]")
     return table
 
 
-def load_cohort(benchmark, predictions):
+def load_cohort(benchmark, predictions, seed=DEFAULT_SEED):
     truth = pd.read_csv(benchmark, sep="\t", usecols=BENCHMARK_COLUMNS)
-    scored = load_predictions(predictions)
+    scored = load_predictions(predictions, seed)
     if truth.isna().any().any() or truth["name"].duplicated().any():
         raise ValueError("Incomplete or duplicated benchmark records")
     if set(truth["name"]) != set(scored["name"]):
@@ -66,8 +70,10 @@ def top_n_recall(labels, scores):
     return float(expected_hits / n)
 
 
-def evaluate(data):
-    """Compute the paper's metrics per seed before averaging across seeds."""
+def evaluate(data, seed=DEFAULT_SEED):
+    """Compute one backbone's AP by distance and screen, and mean recall across genes."""
+    score = f"score_{seed}"
+    result_column = f"seed_{seed}"
     distance = data["distanceToTSS"]
     subsets = {
         "distance_le10kb": distance <= 10_000,
@@ -96,8 +102,7 @@ def evaluate(data):
             positives=int(rows["Regulated"].sum()),
             genes=rows["measuredGeneEnsemblId"].nunique(),
         )
-        for seed, col in zip(SEEDS, SCORE_COLUMNS, strict=False):
-            record[f"seed_{seed}"] = average_precision_score(rows["Regulated"], rows[col])
+        record[result_column] = average_precision_score(rows["Regulated"], rows[score])
         records.append(record)
     idx = np.concatenate(mixed)
     record = dict(
@@ -107,13 +112,10 @@ def evaluate(data):
         positives=int(labels[idx].sum()),
         genes=len(mixed),
     )
-    for seed, col in zip(SEEDS, SCORE_COLUMNS, strict=False):
-        scores = data[col].to_numpy()
-        record[f"seed_{seed}"] = np.mean([top_n_recall(labels[g], scores[g]) for g in mixed])
+    scores = data[score].to_numpy()
+    record[result_column] = np.mean([top_n_recall(labels[g], scores[g]) for g in mixed])
     records.append(record)
-    result = pd.DataFrame.from_records(records)
-    result["mean"] = result[[f"seed_{s}" for s in SEEDS]].mean(axis=1)
-    return result
+    return pd.DataFrame.from_records(records)
 
 
 def main():
@@ -123,16 +125,23 @@ def main():
     source.add_argument("--config", type=Path, help="EPI configuration containing paths.pairs")
     parser.add_argument("--data-root", type=Path, help="Override the configured data root")
     parser.add_argument("--predictions", type=Path, required=True, help="Released wide TSV or directory of fold TSVs")
-    parser.add_argument("--output", type=Path, help="Write a TSV containing per-seed metrics and their means")
+    parser.add_argument("--seed", type=int, help="Backbone seed to evaluate (default: first configured seed or 3407)")
+    parser.add_argument("--output", type=Path, help="Write metrics for the selected backbone seed to a TSV")
     args = parser.parse_args()
     benchmark = args.benchmark
+    seed = args.seed
     if args.config:
         from .data import load_config
 
-        benchmark = load_config(args.config, args.data_root).path("pairs")
+        config = load_config(args.config, args.data_root)
+        benchmark = config.path("pairs")
+        if seed is None and config.raw.get("seeds"):
+            seed = int(config.raw["seeds"][0])
     elif args.data_root:
         parser.error("--data-root applies to --config")
-    metrics = evaluate(load_cohort(benchmark, args.predictions))
+    if seed is None:
+        seed = DEFAULT_SEED
+    metrics = evaluate(load_cohort(benchmark, args.predictions, seed), seed)
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         metrics.to_csv(args.output, sep="\t", index=False, float_format="%.16g")

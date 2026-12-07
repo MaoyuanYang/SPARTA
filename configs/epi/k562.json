@@ -2,9 +2,7 @@
   "genome": "GRCh38",
   "cell_line": "K562",
   "seeds": [
-    3407,
-    42,
-    2026
+    3407
   ],
   "paths": {
     "data_root": "../../data/epi",
@@ -65,9 +63,7 @@
     "preprocessing_manifest": "k562_hdf5_manifest.json",
     "preprocessing_config": "k562_preprocessing.yaml",
     "source_backbone_sha256": {
-      "3407": "6ce087bd9f0b3b97c01dc5ccfbe80f667906c4913b986655e39e36228b45d195",
-      "42": "5879c219b9ca57a3c1bdc0f2e87617b0a98fc6b6b56043f0e1947d5775b55287",
-      "2026": "9e28eb9902ae094b36404cf5ac2898c13bcf57dba73de6a577be4d874e0ef072"
+      "3407": "6ce087bd9f0b3b97c01dc5ccfbe80f667906c4913b986655e39e36228b45d195"
     },
     "benchmark_measured_contacts_sha256": "d103584659585799fa60a58ac9dea06796e04dd76bf87ed1dc27976c8b1b3539"
   },

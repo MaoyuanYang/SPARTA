@@ -30,7 +30,10 @@ class EPIConfig:
 
     def parameters(self, seed):
         path = self.filename.parent / self.raw["folds"]
-        return json.loads(path.read_text(encoding="utf-8"))["folds"][str(seed)]
+        folds = json.loads(path.read_text(encoding="utf-8"))["folds"]
+        if str(seed) not in folds:
+            raise ValueError(f"No fold settings for backbone seed {seed} in {path}. Available: {', '.join(folds)}")
+        return folds[str(seed)]
 
 
 def load_config(path, data_root=None):
